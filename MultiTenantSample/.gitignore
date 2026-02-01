@@ -1,0 +1,19 @@
+
+# Build artifacts
+bin/
+obj/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+
+# Logs
+*.log
+
+# SQLite DB files
+*.db
+
+# IDE
+.vscode/
+.idea/

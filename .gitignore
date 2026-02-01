@@ -1,0 +1,18 @@
+# Visual Studio 2015/2017 cache/options directory
+.vs/
+x64/
+bin/
+obj/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.dll
+*.exe
+*.pdb

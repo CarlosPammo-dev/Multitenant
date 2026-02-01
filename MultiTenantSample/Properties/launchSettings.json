@@ -1,0 +1,28 @@
+{
+  "profiles": {
+    "MultiTenantSample": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "USE_PER_TENANT_DB": "true"
+      },
+      "applicationUrl": "https://localhost:59215;http://localhost:59216"
+    },
+    "IIS Express": {
+      "commandName": "IISExpress",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  },
+  "iisSettings": {
+    "windowsAuthentication": false,
+    "anonymousAuthentication": true,
+    "iisExpress": {
+      "applicationUrl": "http://localhost:60083/",
+      "sslPort": 44373
+    }
+  }
+}
